@@ -1,0 +1,1832 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1963602118535593
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4746546707581054}
+  - component: {fileID: 114151565643580492}
+  m_Layer: 0
+  m_Name: I2Languages
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4746546707581054
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1963602118535593}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114151565643580492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1963602118535593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7554888af13e447d4982f6ad48f0af4b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Google_WebServiceURL: https://script.google.com/macros/s/AKfycbwLRvlZ7je2dOyWGo13PpPJ58meaJ8ApDaQOiCFFg/exec
+  Google_SpreadsheetKey: 1QsHs2O1GoZFyYrkbWELbFNLEAxYtxWTtTxZkXRgb0dA
+  Google_SpreadsheetName: I2Loc AXE.IO Localization
+  Google_LastUpdatedVersion: 1526277756095
+  GoogleUpdateFrequency: 3
+  GoogleUpdateDelay: 5
+  mTerms:
+  - Term: 200 diamonds to revive
+    TermType: 0
+    Description:
+    Languages:
+    - '{0} diamonds to revive'
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: 50 PLAYERS BATTLEGROUNDS
+    TermType: 0
+    Description:
+    Languages:
+    - 50 PLAYERS BATTLEGROUNDS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: AXE IO
+    TermType: 0
+    Description:
+    Languages:
+    - AXE.IO
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Arean Desc
+    TermType: 0
+    Description:
+    Languages:
+    - 6 players brutal battle on a SMALL island
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Arean Mode
+    TermType: 0
+    Description:
+    Languages:
+    - ARENA MODE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BACK
+    TermType: 0
+    Description:
+    Languages:
+    - BACK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BEST
+    TermType: 0
+    Description:
+    Languages:
+    - BEST SCORE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BEST HUNTER RANK
+    TermType: 0
+    Description:
+    Languages:
+    - BEST HUNTER RANK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BEST RANK
+    TermType: 0
+    Description:
+    Languages:
+    - BEST RANK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BEST SCORE
+    TermType: 0
+    Description:
+    Languages:
+    - BEST SCORE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BEST SURVIVER RANK
+    TermType: 0
+    Description:
+    Languages:
+    - BEST SURVIVOR RANK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BEST TEAM SCORE
+    TermType: 0
+    Description:
+    Languages:
+    - BEST TEAM SCORE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BLUE TEAM
+    TermType: 0
+    Description:
+    Languages:
+    - BLUE TEAM
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: BRUTAL BATTLE ARENA
+    TermType: 0
+    Description:
+    Languages:
+    - BRUTAL BATTLEGROUND
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Baird
+    TermType: 0
+    Description:
+    Languages:
+    - Bard
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battle_KillInfo
+    TermType: 0
+    Description:
+    Languages:
+    - '{0} defeated {1}'
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battle_KillInfo_Join
+    TermType: 0
+    Description:
+    Languages:
+    - '{0} has joined the match'
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battle_KillInfo_Survival
+    TermType: 0
+    Description:
+    Languages:
+    - You killed one survivor, {0} survivors left
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battle_KillInfo_Survival1
+    TermType: 0
+    Description:
+    Languages:
+    - A survivor has been killed, {0} survivors left
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battle_Survival
+    TermType: 0
+    Description:
+    Languages:
+    - Survivors:{0}
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battleground
+    TermType: 0
+    Description:
+    Languages:
+    - BATTLEGROUND
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Battleground Desc
+    TermType: 0
+    Description:
+    Languages:
+    - 50 survivors fight till the last man
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Berserker
+    TermType: 0
+    Description:
+    Languages:
+    - Berserker
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Butcher
+    TermType: 0
+    Description:
+    Languages:
+    - Butcher
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: CANCEL
+    TermType: 0
+    Description:
+    Languages:
+    - CANCEL
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Change Team
+    TermType: 0
+    Description:
+    Languages:
+    - Change Team
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Chief
+    TermType: 0
+    Description:
+    Languages:
+    - Chief
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Click here to change camera
+    TermType: 0
+    Description:
+    Languages:
+    - Click here to change camera
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Click on the map to select spawn point
+    TermType: 0
+    Description:
+    Languages:
+    - Click on the map to select spawn point
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Connecting
+    TermType: 0
+    Description:
+    Languages:
+    - Connecting...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Connection has been lost  Please reconnect to the match
+    TermType: 0
+    Description:
+    Languages:
+    - Connection has been lost. Please re-join the match.
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Conqueror
+    TermType: 0
+    Description:
+    Languages:
+    - Conqueror
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Create Room
+    TermType: 0
+    Description:
+    Languages:
+    - CREATE MATCH
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Creator
+    TermType: 0
+    Description:
+    Languages:
+    - Creator
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DEATHMATCH
+    TermType: 0
+    Description:
+    Languages:
+    - DEATHMATCH
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DIAMONDS
+    TermType: 0
+    Description:
+    Languages:
+    - DIAMONDS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DRAGON HUNTER
+    TermType: 0
+    Description:
+    Languages:
+    - DRAGON HUNTER
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DRAGON HUNTER Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Team up with your friends and fight the giant dragon
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Dark Knight
+    TermType: 0
+    Description:
+    Languages:
+    - Dark Knight
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Drown_Warning
+    TermType: 0
+    Description:
+    Languages:
+    - Drowning! Get of of the warter!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Druid
+    TermType: 0
+    Description:
+    Languages:
+    - Druid
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: EQUIP
+    TermType: 0
+    Description:
+    Languages:
+    - EQUIP
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: EQUIPED
+    TermType: 0
+    Description:
+    Languages:
+    - EQUIPED
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: EVOLVE
+    TermType: 0
+    Description:
+    Languages:
+    - EVOLVE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Enter room name
+    TermType: 0
+    Description:
+    Languages:
+    - Enter match name...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Enter text
+    TermType: 0
+    Description:
+    Languages:
+    - Enter name...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Evolve_Info
+    TermType: 0
+    Description:
+    Languages:
+    - Kill {0} more enemies with this weapon to evolve
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Evolve_Info_Shield
+    TermType: 0
+    Description:
+    Languages:
+    - Block {0} more attacks with this shield to evolve
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Evolve_Success
+    TermType: 0
+    Description:
+    Languages:
+    - This weapon killed more than {0} enemies, ready to EVOLVE!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Evolve_Success_Shield
+    TermType: 0
+    Description:
+    Languages:
+    - This shield blocked more than {0} attacks, ready to EVOLVE!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Executioner
+    TermType: 0
+    Description:
+    Languages:
+    - Executioner
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: FOLLOW
+    TermType: 0
+    Description:
+    Languages:
+    - FOLLOW
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: FREE
+    TermType: 0
+    Description:
+    Languages:
+    - FREE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Flood_Coming_Text
+    TermType: 0
+    Description:
+    Languages:
+    - The hurricane is coming, go to higher place!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Flood_Text
+    TermType: 0
+    Description:
+    Languages:
+    - The hurricane will come in {0} seconds
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Fragment_Buy
+    TermType: 0
+    Description:
+    Languages:
+    - Get more weapon fragments at the end of each match, or <color=red>buy {0} fragments</color>
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Fragment_Info
+    TermType: 0
+    Description:
+    Languages:
+    - You need <color=red>{0} more fragments</color> to upgrade this weapon.
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Fragment_Required
+    TermType: 0
+    Description:
+    Languages:
+    - '{0}/{1} fragements required'
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Guard
+    TermType: 0
+    Description:
+    Languages:
+    - Guard
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Guardian
+    TermType: 0
+    Description:
+    Languages:
+    - Guardian
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: HEROES
+    TermType: 0
+    Description:
+    Languages:
+    - HEROES
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: HUD_Level
+    TermType: 0
+    Description:
+    Languages:
+    - Lv.{0}
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Help
+    TermType: 0
+    Description:
+    Languages:
+    - Help
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Hits
+    TermType: 0
+    Description:
+    Languages:
+    - Hits
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: How To Play
+    TermType: 0
+    Description:
+    Languages:
+    - How To Play
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: How much would you like to buy
+    TermType: 0
+    Description:
+    Languages:
+    - How much would you like to buy?
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: How to play
+    TermType: 0
+    Description:
+    Languages:
+    - How to play
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Hunter
+    TermType: 0
+    Description:
+    Languages:
+    - Hunter
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: ISLAND SURVIVAL
+    TermType: 0
+    Description:
+    Languages:
+    - HURRICANE SURVIVAL
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Immune_Fire
+    TermType: 0
+    Description:
+    Languages:
+    - this shield is immune from fire explosion
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Immune_Sword
+    TermType: 0
+    Description:
+    Languages:
+    - this shield is immune from sword attack
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Input_Exists
+    TermType: 0
+    Description:
+    Languages:
+    - Match name already exists
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Input_Length
+    TermType: 0
+    Description:
+    Languages:
+    - must be 6-14 characters
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: JOIN
+    TermType: 0
+    Description:
+    Languages:
+    - JOIN
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Kills
+    TermType: 0
+    Description:
+    Languages:
+    - Kills
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: King
+    TermType: 0
+    Description:
+    Languages:
+    - King
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Later
+    TermType: 0
+    Description:
+    Languages:
+    - Later
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Lawbringer
+    TermType: 0
+    Description:
+    Languages:
+    - Lawbringer
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Leave Game
+    TermType: 0
+    Description:
+    Languages:
+    - Leave Game?
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Leave Match
+    TermType: 0
+    Description:
+    Languages:
+    - Leave Match?
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Level
+    TermType: 0
+    Description:
+    Languages:
+    - Level
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Loading
+    TermType: 0
+    Description:
+    Languages:
+    - Connecting...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: MAX LEVEL
+    TermType: 0
+    Description:
+    Languages:
+    - MAX LEVEL
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: MULIPLAYER
+    TermType: 0
+    Description:
+    Languages:
+    - 
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: MULTIPLAYER
+    TermType: 0
+    Description:
+    Languages:
+    - MULTIPLAYER
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Match Name
+    TermType: 0
+    Description:
+    Languages:
+    - Match Name
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Match_Will_Begin
+    TermType: 0
+    Description:
+    Languages:
+    - 'Match will begin in:'
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Menu
+    TermType: 0
+    Description:
+    Languages:
+    - Menu
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Message_Create
+    TermType: 0
+    Description:
+    Languages:
+    - Creating match...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Message_Find
+    TermType: 0
+    Description:
+    Languages:
+    - Found {0} players, starting match...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Message_Search
+    TermType: 0
+    Description:
+    Languages:
+    - Searching for match...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Message_Wait
+    TermType: 0
+    Description:
+    Languages:
+    - Wating for players...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Multiplayer
+    TermType: 0
+    Description:
+    Languages:
+    - Multiplayer
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Music
+    TermType: 0
+    Description:
+    Languages:
+    - Music
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: NEW BEST
+    TermType: 0
+    Description:
+    Languages:
+    - NEW BEST
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: NEW SKILL UNLOCKED
+    TermType: 0
+    Description:
+    Languages:
+    - NEW SKILL UNLOCKED!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: NEXT
+    TermType: 0
+    Description:
+    Languages:
+    - NEXT
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: NEXT LEVEL
+    TermType: 0
+    Description:
+    Languages:
+    - NEXT LEVEL
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Network_Lost
+    TermType: 0
+    Description:
+    Languages:
+    - Connection has been lost. Please enable network access and retry.
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: New_Skill_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - "This ability will be permentally added to your match. \nUnlock more characters with the same skill type to upgrade this skill."
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Nickname
+    TermType: 0
+    Description:
+    Languages:
+    - Nickname
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: No
+    TermType: 0
+    Description:
+    Languages:
+    - No
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: OK
+    TermType: 0
+    Description:
+    Languages:
+    - OK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Online Survival Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Fight against real players on the deadly hurricane island
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: PAUSED
+    TermType: 0
+    Description:
+    Languages:
+    - PAUSED
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Peacekeeper
+    TermType: 0
+    Description:
+    Languages:
+    - Peacekeeper
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Play against real player around the world
+    TermType: 0
+    Description:
+    Languages:
+    - Play against real players around the world
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Player
+    TermType: 0
+    Description:
+    Languages:
+    - Player
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Players
+    TermType: 0
+    Description:
+    Languages:
+    - Players
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Popup_Ads
+    TermType: 0
+    Description:
+    Languages:
+    - Watch video Ads for extra life
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_AxeRange
+    TermType: 0
+    Description:
+    Languages:
+    - axe attack range
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_AxeSize
+    TermType: 0
+    Description:
+    Languages:
+    - size of axe
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_AxeSpeed
+    TermType: 0
+    Description:
+    Languages:
+    - axe attack speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_RollSpeed
+    TermType: 0
+    Description:
+    Languages:
+    - rolling speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_Speed
+    TermType: 0
+    Description:
+    Languages:
+    - move speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_SwordSize
+    TermType: 0
+    Description:
+    Languages:
+    - sword attck range
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Prop_SwordSpeed
+    TermType: 0
+    Description:
+    Languages:
+    - sword attack speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Quick Match
+    TermType: 0
+    Description:
+    Languages:
+    - QUICK MATCH
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: RANK
+    TermType: 0
+    Description:
+    Languages:
+    - RANK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: RED TEAM
+    TermType: 0
+    Description:
+    Languages:
+    - RED TEAM
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: RETRY
+    TermType: 0
+    Description:
+    Languages:
+    - RETRY
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Raider
+    TermType: 0
+    Description:
+    Languages:
+    - Raider
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Rank
+    TermType: 0
+    Description:
+    Languages:
+    - Rank
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Rate
+    TermType: 0
+    Description:
+    Languages:
+    - Rate
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Rate_Content
+    TermType: 0
+    Description:
+    Languages:
+    - Take a moment to rate us!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Rate_Title
+    TermType: 0
+    Description:
+    Languages:
+    - Like the game?
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Require_Fire
+    TermType: 0
+    Description:
+    Languages:
+    - require {0} less level to equip an explosive axe
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Require_Fire2
+    TermType: 0
+    Description:
+    Languages:
+    - require {0} more level to equip an explosive axe
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Require_Shield
+    TermType: 0
+    Description:
+    Languages:
+    - require {0} less level to equip a shield
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Require_Shield2
+    TermType: 0
+    Description:
+    Languages:
+    - require {0} more level to equip a sword
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Require_Sword
+    TermType: 0
+    Description:
+    Languages:
+    - require {0} less level to equip a sword
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Require_Sword2
+    TermType: 0
+    Description:
+    Languages:
+    - require {0} more level to equip an explosive axe
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Resume
+    TermType: 0
+    Description:
+    Languages:
+    - RESUME
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Retry
+    TermType: 0
+    Description:
+    Languages:
+    - Retry
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Revive Now
+    TermType: 0
+    Description:
+    Languages:
+    - Revive Now ?
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Reward X3
+    TermType: 0
+    Description:
+    Languages:
+    - Reward X3
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Room is not avaliable or this match is over
+    TermType: 0
+    Description:
+    Languages:
+    - Room is not avaliable or this match is over
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: SCORE
+    TermType: 0
+    Description:
+    Languages:
+    - SCORE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: SCORE TABLE
+    TermType: 0
+    Description:
+    Languages:
+    - SCORE TABLE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: SETTINGS
+    TermType: 0
+    Description:
+    Languages:
+    - SETTINGS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: SKILLS
+    TermType: 0
+    Description:
+    Languages:
+    - SKILLS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: SURVIVERS
+    TermType: 0
+    Description:
+    Languages:
+    - SURVIVERS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: SURVIVOR RANK
+    TermType: 0
+    Description:
+    Languages:
+    - SURVIVOR RANK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Score
+    TermType: 0
+    Description:
+    Languages:
+    - Score
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Scout
+    TermType: 0
+    Description:
+    Languages:
+    - Scout
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Select
+    TermType: 0
+    Description:
+    Languages:
+    - Select
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Settings
+    TermType: 0
+    Description:
+    Languages:
+    - Settings
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Share
+    TermType: 0
+    Description:
+    Languages:
+    - Share
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Share Now
+    TermType: 0
+    Description:
+    Languages:
+    - Share Now?
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Share this game with friends to unlock
+    TermType: 0
+    Description:
+    Languages:
+    - Share this game with friends to unlock
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Share_Text
+    TermType: 0
+    Description:
+    Languages:
+    - AXE.IO is extremly fun!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Single Player
+    TermType: 0
+    Description:
+    Languages:
+    - SINGLE PLAYER
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill1_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Axe throwing speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill1_Name
+    TermType: 0
+    Description:
+    Languages:
+    - Fast Hand
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill2_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Exp from gold collecting
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill2_Name
+    TermType: 0
+    Description:
+    Languages:
+    - Gold Hunter
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill3_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Duration of Berserker Rage
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill3_Name
+    TermType: 0
+    Description:
+    Languages:
+    - Demon Within
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill4_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Character movement speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill4_Name
+    TermType: 0
+    Description:
+    Languages:
+    - Boots of Speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill5_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Exp from killing enemy
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill5_Name
+    TermType: 0
+    Description:
+    Languages:
+    - Winner Reward
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill_Level
+    TermType: 0
+    Description:
+    Languages:
+    - Level {0}
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill_Point
+    TermType: 0
+    Description:
+    Languages:
+    - SKILL POINTS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Skill_Unlock
+    TermType: 0
+    Description:
+    Languages:
+    - Unlock more heroes will upgrade this skill
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Sorceress
+    TermType: 0
+    Description:
+    Languages:
+    - Sorceress
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Sound
+    TermType: 0
+    Description:
+    Languages:
+    - Sound
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Speed
+    TermType: 0
+    Description:
+    Languages:
+    - Speed
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Store
+    TermType: 0
+    Description:
+    Languages:
+    - Store
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Survival_Rank
+    TermType: 0
+    Description:
+    Languages:
+    - RANK {0}/{1}
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Survival_Winner
+    TermType: 0
+    Description:
+    Languages:
+    - WINNER WINNER, CHICKEN DINNER
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Survivors_Found
+    TermType: 0
+    Description:
+    Languages:
+    - 'Total players found: {0}, bots: {1}'
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: TEAM DEATHMATCH
+    TermType: 0
+    Description:
+    Languages:
+    - TEAM DEATHMATCH
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: TOP
+    TermType: 0
+    Description:
+    Languages:
+    - TOP
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Task_Kills
+    TermType: 0
+    Description:
+    Languages:
+    - In AREANA MODE make {0} kills in a single game to unlock!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Task_Score
+    TermType: 0
+    Description:
+    Languages:
+    - In AREANA MODE get {0} scores in a single game to unlock!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Task_Survive
+    TermType: 0
+    Description:
+    Languages:
+    - In AREANA MODE survive for {0} seconds in a single game to unlock!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Task_TotalKills
+    TermType: 0
+    Description:
+    Languages:
+    - In AREANA MODE get a total of {0} kills to unlock!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Thief
+    TermType: 0
+    Description:
+    Languages:
+    - Thief
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Explosive
+    TermType: 0
+    Description:
+    Languages:
+    - I AM EXPLOSIVE!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Explosive_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Hit me
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Fire
+    TermType: 0
+    Description:
+    Languages:
+    - CAMP FIRE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Fire_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Set your axes on fire!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Require_Level
+    TermType: 0
+    Description:
+    Languages:
+    - Require level {0}
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Shield
+    TermType: 0
+    Description:
+    Languages:
+    - SHIELD
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Shield_Back
+    TermType: 0
+    Description:
+    Languages:
+    - SHIELD (Behind)
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Shield_Back_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Block attacks from behind
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Shield_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Block attacks in front
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Sword
+    TermType: 0
+    Description:
+    Languages:
+    - SWORD
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tip_Sword_Desc
+    TermType: 0
+    Description:
+    Languages:
+    - Kill your enemy
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tutorial
+    TermType: 0
+    Description:
+    Languages:
+    - Tutorial
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tutorial_Page1
+    TermType: 0
+    Description:
+    Languages:
+    - Throw axe at enemy. One shot one kill!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tutorial_Page2
+    TermType: 0
+    Description:
+    Languages:
+    - Pick up axe on the ground to continue!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tutorial_Page3
+    TermType: 0
+    Description:
+    Languages:
+    - Use your Roll button to evade!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Tutorial_Page4
+    TermType: 0
+    Description:
+    Languages:
+    - Pick up coins to upgrade. Then you can equip more than one axe!
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: UPGRADE
+    TermType: 0
+    Description:
+    Languages:
+    - UPGRADE
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Unlock
+    TermType: 0
+    Description:
+    Languages:
+    - UNLOCK
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Unlock with
+    TermType: 0
+    Description:
+    Languages:
+    - Unlock with
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Unlock_PvP
+    TermType: 0
+    Description:
+    Languages:
+    - Score {0} in arena mode to unlock
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: WEAPONS
+    TermType: 0
+    Description:
+    Languages:
+    - WEAPONS
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Waiting for player
+    TermType: 0
+    Description:
+    Languages:
+    - Waiting for player...
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Warden
+    TermType: 0
+    Description:
+    Languages:
+    - Warden
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Warlord
+    TermType: 0
+    Description:
+    Languages:
+    - Warlord
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Watch video after this match
+    TermType: 0
+    Description:
+    Languages:
+    - Watch video after this match
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Watch video now
+    TermType: 0
+    Description:
+    Languages:
+    - Watch video now
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Witch
+    TermType: 0
+    Description:
+    Languages:
+    - Witch
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Wizard
+    TermType: 0
+    Description:
+    Languages:
+    - Wizard
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: You
+    TermType: 0
+    Description:
+    Languages:
+    - You
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: You will keep your level and all items after revive
+    TermType: 0
+    Description:
+    Languages:
+    - You will keep your level and all items after revive
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: unlock new character to get more skill points
+    TermType: 0
+    Description:
+    Languages:
+    - unlock new hero to get more skill points
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Survival_Loser
+    TermType: 0
+    Description:
+    Languages:
+    - DEFEATED
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: 7 DAYS REWARD
+    TermType: 0
+    Description:
+    Languages:
+    - 7 DAYS REWARD
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Enter this game after 0:00 AM tomorrow unlock
+    TermType: 0
+    Description:
+    Languages:
+    - Enter this game after 0:00 AM tomorrow to unlock
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 5
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 5
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 6
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 6
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 7
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 7
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 4
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 4
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 1
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 1
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 2
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 2
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: DAY 3
+    TermType: 0
+    Description:
+    Languages:
+    - DAY 3
+    Languages_Touch:
+    - 
+    Flags: 00
+  - Term: Advanced Tutorial
+    TermType: 0
+    Description:
+    Languages:
+    - Advanced Tutorial
+    Languages_Touch:
+    - 
+    Flags: 00
+  mLanguages:
+  - Name: English
+    Code: en
+    Flags: 0
+  CaseInsensitiveTerms: 0
+  Assets: []
+  NeverDestroy: 1
+  UserAgreesToHaveItOnTheScene: 0
+  UserAgreesToHaveItInsideThePluginsFolder: 0
+  OnMissingTranslation: 1
+  mTerm_AppName:
+  IgnoreDeviceLanguage: 0

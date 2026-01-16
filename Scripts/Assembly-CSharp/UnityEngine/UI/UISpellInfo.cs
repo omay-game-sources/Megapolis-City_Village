@@ -1,0 +1,26 @@
+using System;
+
+namespace UnityEngine.UI
+{
+	[Serializable]
+	public class UISpellInfo
+	{
+		public int ID;
+
+		public string Name;
+
+		public Sprite Icon;
+
+		public string Description;
+
+		public float Range;
+
+		public float Cooldown;
+
+		public float CastTime;
+
+		public float PowerCost;
+
+		public UISpellInfo_Flags Flags;
+	}
+}

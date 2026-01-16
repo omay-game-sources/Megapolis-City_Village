@@ -1,0 +1,37 @@
+using UnityEngine;
+
+public class AxisPlayerMove : MonoBehaviour
+{
+	public float moveSpeed;
+
+	public int rotationSpeed;
+
+	public float gravity;
+
+	public float jumpSpeed;
+
+	public Transform myRotationObject;
+
+	private Camera myCamera;
+
+	private Transform myTransform;
+
+	private CharacterController controller;
+
+	private Animator animator;
+
+	private Vector3 moveDirection;
+
+	private void Start()
+	{
+	}
+
+	public void Update()
+	{
+	}
+
+	private bool IsGrounded()
+	{
+		return false;
+	}
+}
